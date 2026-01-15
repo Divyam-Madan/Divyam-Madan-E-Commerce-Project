@@ -1,0 +1,325 @@
+*{
+    margin:0px;
+    font-family:Arial, Helvetica, sans-serif;
+    border:border-box;
+}
+.navbar{
+    height:100px;
+    background-color:#0f1111;
+    color:white;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:15px;
+}
+
+.navlogo{
+    height:100px;
+    width:100px;
+    transform:scale(1);
+    margin-top: -18px;
+}
+.logo{
+    background-image: url("Divyam.png");
+    background-size:cover;
+    width:100%;
+    height:100px;
+    min-width: 100px;
+    transform: scale(0.8);
+}
+.border {
+    border: 2px solid transparent;
+    padding: 8px;
+}
+
+.border:hover {
+    border: 2px solid yellow;
+    border-radius: 4px;
+}
+
+.fa-location-dot {
+    font-size: 1rem; 
+
+}
+.navaddress{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 70px;
+    width: 140px;
+}
+
+.del {
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.in {
+    font-size: 1rem;
+    font-weight: bold;
+}
+.add-icon{
+    display:flex;
+    align-items: center;
+    gap: 4px;
+}
+
+
+
+
+
+
+.navsearch{
+    align-items:center;
+    background-color:rgb(237, 164, 6);
+    display:flex;
+    height:40px;
+    width:600px;
+    border-radius:4px;
+    overflow: hidden;
+}
+.navsearch select,
+.navsearch input {
+    height: 100%;
+    border: none;
+    outline: none;
+}
+
+.navsearch input {
+    width: 100%;
+    padding: 0 10px;
+}
+
+.searchicon {
+    padding: 0 10px;
+    background-color: #febd69;
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.all{
+    text-align: center;
+}
+.fa-magnifying-glass{
+    width:20px;
+
+}
+
+
+
+
+
+
+
+span{
+    font-size: 0.8rem;
+   
+
+}
+.navsecond{
+    font-size: 1rem;
+    font-weight: 600;
+    
+}
+.navsignin,
+.navreturn,
+.cart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 80px;
+    text-align: center;
+    gap:10px;
+}
+
+.cart i{
+    font-size: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.panel {
+    display: flex;
+    height: 40px;
+    align-items: center;
+    justify-content: space-between;
+    color: wheat;
+    background-color: #222f3d;
+    padding: 0 20px;
+    gap: 50px;
+    white-space: nowrap; /* Prevent wrapping */
+    overflow: hidden;
+}
+
+.panelall {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.panelops {
+    display: flex;
+    gap: 100px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.panelops p {
+    margin: 0;
+}
+
+.paneldeals {
+    font-size: 1rem;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
+
+
+
+
+
+
+
+.herosection{
+    background-image: url("heroimg.jpg");
+    background-size:cover;
+    height:500px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+}
+.heromess{
+    height:30px;
+    font-size: 0.9rem;
+    background-color:  #febd69;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    width:1030px ;
+    
+
+}
+.heromess a{
+    color: rgb(49, 72, 176);
+}
+
+
+
+
+
+
+
+
+
+.shopsection{
+    display: flex;
+    flex-wrap: wrap;
+    align-items:center;
+    justify-content: space-evenly;
+    background-color:rgb(249, 216, 140) ;
+
+}
+.box{
+    height:460px;
+    width:22%;
+    border:2px solid black;
+    background-color: white;
+    padding:20px 0px 15px;
+    margin-top: 10px;
+
+}
+.boximg{
+    height:400px;
+    background-image: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.boxcontent{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+h2{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+.footpanel1{
+    background-color: #c09a31;
+    height:60px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.footpanel2{
+    background-color: #c6aa5f;
+    display: flex;
+    height:300px;
+    justify-content:space-evenly;
+}
+ul p{
+    font-size: 1.2rem;
+}
+ul a{
+    display: block;
+    font-size:1rem;
+    margin-top: 8px;
+}
+ul{
+    margin-top: 40px;
+}
+.footpanel3{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #c6aa5f;
+    color:white;
+    border-top: 0.5px solid white;
+    height:400px;
+    width:100%;
+}
+.footpanel3 .logo{
+    background-image: url("Divyam.png");
+    background-size:cover;
+    width: 400px;
+    height: 400px;
+
+}
+.footpanel4{
+    background-color:#c09a31;
+    height:70px;
+
+}
+.pages{
+    font-size: 0.8rem;
+    text-align: center;
+    padding-top: 15px;
+}
+.copyright{
+    font-size: 1rem;
+    text-align: center;
+    padding-top: 10px;
+}
